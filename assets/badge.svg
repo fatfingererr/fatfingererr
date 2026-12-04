@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="t">
+<title id="t">fatfingererr: a lambda in parentheses, circled by the word FATFINGERERROR</title>
+<defs>
+<path id="ring" d="M 80.0,80.0 m -60,0 a 60,60 0 1,1 120,0 a 60,60 0 1,1 -120,0"/>
+</defs>
+<circle cx="80.0" cy="80.0" r="78.0" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<circle cx="80.0" cy="80.0" r="47" fill="none" stroke="#1b222c" stroke-width="1"/>
+<g>
+<animateTransform attributeName="transform" type="rotate" from="0 80.0 80.0" to="360 80.0 80.0" dur="24s" repeatCount="indefinite"/>
+<text font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600" fill="#8b949e" letter-spacing="1"><textPath href="#ring" textLength="375.0" lengthAdjust="spacing">FATFINGERERROR · FATFINGERERROR · FATFINGERERROR · </textPath></text>
+</g>
+<text x="80.0" y="96.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace" font-size="44" font-weight="700"><tspan fill="#484f58">(</tspan><tspan fill="#3fb950">λ</tspan><tspan fill="#484f58">)</tspan></text>
+</svg>
