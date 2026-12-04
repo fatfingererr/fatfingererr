@@ -1,5 +1,3 @@
-# Hi, I'm Ricky 👋📈
-
 <img src="./assets/banner.svg" alt="Banner that says Ricky Wang, Quant Dev in Taipei, Taiwan, next to a candlestick chart with a footprint, bar delta and volume profile">
 
 I'm a quant developer in Taipei, and I've been trading markets with code since 2010. I started out with reinforcement learning and heuristic search; these days most of my time goes into trading infrastructure in Rust: order gateways, FIX engines, risk control and exchange simulators. On the research side I care most about market microstructure, especially volume profile and order flow, and I wrote an [illustrated guide to Volume Profile](https://github.com/fatfingererr/volume-profile-intro) in Traditional Chinese.
@@ -17,7 +15,7 @@ I'm also an Emacs user and a Lisp lover, and I've given talks at [ClojureTW](htt
 
 ## Find me around the web 🌎: <a href="https://fatfingererr.github.io"><img align="right" width="150" height="150" src="./assets/badge.svg" alt="A lambda in parentheses, circled by the word FATFINGERERROR"></a>
 
-- Writing on [my blog](https://fatfingererr.github.io), and about Rust and C on [c2rust.dev](https://c2rust.dev) ✍️
+- Writing on [my blog](https://fatfingererr.github.io). ✍️
 - Keeping my slide decks at [fatfingererr.github.io/slides](https://fatfingererr.github.io/slides/) 🗂️
 - Sharing updates on [X](https://x.com/fatfingererr) 💬
 - Making videos on [YouTube](https://www.youtube.com/@fatfingererr) 📹
